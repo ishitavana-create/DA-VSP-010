@@ -36,6 +36,8 @@ a,b=b,a;print(a)
 print(b)
 a,b,c,d=9,4.5,'codegnan ','true'
 print(d)
+a="Codegnan"
+print(a)
 """
 #Identifiers---> Names given to variables,fuction,class,modukes....
 # They also follow the rules of variables...
