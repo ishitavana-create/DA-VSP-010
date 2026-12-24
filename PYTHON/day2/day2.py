@@ -27,7 +27,8 @@ true=45
 print(true)
 """
  
-# MUltiassignment of variables
+#MUltiassignment of variables
+"""
 a=10
 a,b=15,'codegnan'
 print(a)
@@ -41,3 +42,6 @@ print(a)
 """
 #Identifiers---> Names given to variables,fuction,class,modukes....
 # They also follow the rules of variables...
+
+a,b,c= "codegnan",9,45
+print(a)
